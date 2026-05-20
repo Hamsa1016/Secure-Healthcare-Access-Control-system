@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MedAccess - Login</title>
+<link rel="stylesheet" href="login.css"/>
+<style>
+/* MESSAGE BOX */
+#message-box {
+    display: none; /* hidden initially */
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #ffe2e2;
+    color: #b00020;
+    font-weight: 600;
+    text-align: center;
+    white-space: pre-line; /* Allows \n for line breaks */
+}
+.register-link {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+.register-link a {
+    color: #0e7c86;
+    text-decoration: underline;
+    font-weight: 600;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="left-panel">
+        <img src="media/loginImg.jpeg" alt="Healthcare Team">
+    </div>
+    <div class="right-panel">
+        <h2>Welcome</h2>
+        <p>Please enter your credentials to continue</p>
+
+        <div class="input-group">
+            <input type="text" id="username" placeholder="Enter Username" 
+                   onkeydown="if(event.key==='Enter') login()"/>
+        </div>
+
+        <div class="input-group">
+            <input type="password" id="password" placeholder="Enter Password" 
+                   onkeydown="if(event.key==='Enter') login()"/>
+        </div>
+
+        <button onclick="login()" id="loginBtn">LOGIN</button>
+
+        <!-- MESSAGE BOX -->
+        <div id="message-box"></div>
+
+        <!-- REGISTER LINK -->
+        <div class="register-link">
+            Don't have an account? <a href="register.html">Register Now</a>
+        </div>
+    </div>
+</div>
+
+<script>
+const API_URL = "http://localhost:8080";
+
+async function login() {
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value.trim();
+    const msgBox = document.getElementById("message-box");
+    msgBox.style.display = "none";
+    msgBox.innerHTML = "";
+
+    if (!username || !password) {
+        msgBox.style.display = "block";
+        msgBox.innerText = "Enter credentials ❌";
+        return;
+    }
+
+    const btn = document.getElementById("loginBtn");
+    btn.disabled = true;
+    btn.innerText = "Logging in...";
+
+    let latitude = 0, longitude = 0;
+    if (navigator.geolocation) {
+        await new Promise(resolve => navigator.geolocation.getCurrentPosition(pos => {
+            latitude = pos.coords.latitude; longitude = pos.coords.longitude; resolve();
+        }, () => resolve()));
+    }
+
+    try {
+        const res = await fetch(`${API_URL}/auth/login`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ username, password, latitude, longitude })
+        });
+
+        const result = await res.json();
+
+        if (res.ok) {
+            localStorage.clear();
+            localStorage.setItem("token", result.token);
+
+            let role = (result.role || "").toUpperCase();
+            if (role.startsWith("ROLE_")) role = role.replace("ROLE_", "");
+            localStorage.setItem("role", role);
+            localStorage.setItem("username", result.username || "");
+            localStorage.setItem("subRole", (result.subRole || "").toUpperCase());
+
+            // ✅ Fixed: all nurse sub-types route to nurse-dashboard
+            const nurseRoles = ["NURSE", "HEAD_NURSE", "DEPT_NURSE", "DEPARTMENT_NURSE"];
+
+            if (role === "ADMIN")              window.location.href = "admin-dashboard.html";
+            else if (role === "DOCTOR")        window.location.href = "doctor-dashboard.html";
+            else if (nurseRoles.includes(role)) window.location.href = "nurse-dashboard.html";
+            else if (role === "RECEPTIONIST")  window.location.href = "receptionist-dashboard.html";
+            else {
+                msgBox.style.display = "block";
+                msgBox.innerText = "Unknown role: " + role;
+            }
+
+        } else {
+            msgBox.style.display = "block";
+            msgBox.innerHTML = result.error || "Login failed ❌";
+        }
+
+    } catch (err) {
+        msgBox.style.display = "block";
+        msgBox.innerText = "Server not reachable ❌";
+    }
+
+    btn.disabled = false;
+    btn.innerText = "LOGIN";
+}
+</script>
+</body>
+</html>

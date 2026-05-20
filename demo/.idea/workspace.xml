@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="49dfe410-5529-4968-9bc6-430ab1f93b59" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/../demo\exportToHTML" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="C:\apache-maven-4.0.0-rc-5" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="38sPfDtQiiZjyNVVpNB1U8EJyPL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.DemoApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Anantha Lakshmi/Downloads/demo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/demo/src/main/java/com/example/demo/DemoApplication/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql",
+      "mysql_aurora"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.example.demo.service" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.demo.model" />
+      <recent name="com.example.demo.security" />
+      <recent name="com.example.demo.service" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="DemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.demo.DemoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="Logical" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="49dfe410-5529-4968-9bc6-430ab1f93b59" name="Changes" comment="" />
+      <created>1769585408568</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769585408568</updated>
+      <workItem from="1769585412511" duration="2590000" />
+      <workItem from="1769834827714" duration="3870000" />
+      <workItem from="1769849850373" duration="610000" />
+      <workItem from="1769957337182" duration="1757000" />
+      <workItem from="1769963695580" duration="3195000" />
+      <workItem from="1770010854411" duration="3829000" />
+      <workItem from="1770039078962" duration="1571000" />
+      <workItem from="1770122204478" duration="4252000" />
+      <workItem from="1770130209144" duration="1567000" />
+      <workItem from="1770140185170" duration="4734000" />
+      <workItem from="1770187936229" duration="811000" />
+      <workItem from="1770216214957" duration="2724000" />
+      <workItem from="1770270949608" duration="12891000" />
+      <workItem from="1770295510603" duration="8750000" />
+      <workItem from="1770355277544" duration="954000" />
+      <workItem from="1770356277221" duration="1252000" />
+      <workItem from="1770359132821" duration="3268000" />
+      <workItem from="1770362487982" duration="5477000" />
+      <workItem from="1770382106206" duration="10449000" />
+      <workItem from="1770445195368" duration="1882000" />
+      <workItem from="1770460851816" duration="9705000" />
+      <workItem from="1770475388482" duration="1901000" />
+      <workItem from="1770618554097" duration="14861000" />
+      <workItem from="1770701174758" duration="20821000" />
+      <workItem from="1770777326430" duration="5430000" />
+      <workItem from="1770805661740" duration="5801000" />
+      <workItem from="1770870614981" duration="3412000" />
+      <workItem from="1770895151993" duration="7609000" />
+      <workItem from="1770962468961" duration="4511000" />
+      <workItem from="1770988027326" duration="5719000" />
+      <workItem from="1771039798879" duration="1688000" />
+      <workItem from="1771073370942" duration="13096000" />
+      <workItem from="1771145200587" duration="16536000" />
+      <workItem from="1771219977121" duration="11701000" />
+      <workItem from="1771260577018" duration="3475000" />
+      <workItem from="1771312002039" duration="13924000" />
+      <workItem from="1771379247550" duration="604000" />
+      <workItem from="1771380716280" duration="19000" />
+      <workItem from="1771942482402" duration="227000" />
+      <workItem from="1771942731829" duration="856000" />
+      <workItem from="1771943615249" duration="811000" />
+      <workItem from="1771944452065" duration="474000" />
+      <workItem from="1771944949716" duration="880000" />
+      <workItem from="1771997291425" duration="979000" />
+      <workItem from="1772035332755" duration="1644000" />
+      <workItem from="1772083775568" duration="902000" />
+      <workItem from="1772113988041" duration="812000" />
+      <workItem from="1772165675041" duration="1020000" />
+      <workItem from="1772248433210" duration="2859000" />
+      <workItem from="1772254632747" duration="181000" />
+      <workItem from="1772341800149" duration="2118000" />
+      <workItem from="1772343963003" duration="714000" />
+      <workItem from="1772344706604" duration="1171000" />
+      <workItem from="1772436756363" duration="1336000" />
+      <workItem from="1772438240873" duration="1883000" />
+      <workItem from="1772446284437" duration="982000" />
+      <workItem from="1772457165568" duration="1555000" />
+      <workItem from="1772528370055" duration="1675000" />
+      <workItem from="1772543617347" duration="3796000" />
+      <workItem from="1772598779697" duration="1314000" />
+      <workItem from="1772602736409" duration="3032000" />
+      <workItem from="1772614198177" duration="304000" />
+      <workItem from="1772629054254" duration="5274000" />
+      <workItem from="1772683379473" duration="898000" />
+      <workItem from="1772714110151" duration="3000000" />
+      <workItem from="1772768040290" duration="1192000" />
+      <workItem from="1772774160106" duration="1606000" />
+      <workItem from="1772800967602" duration="1976000" />
+      <workItem from="1772808136800" duration="1712000" />
+      <workItem from="1772809891488" duration="547000" />
+      <workItem from="1772812639796" duration="1233000" />
+      <workItem from="1772815265139" duration="995000" />
+      <workItem from="1772816290892" duration="2674000" />
+      <workItem from="1772857275760" duration="43000" />
+      <workItem from="1772868618156" duration="1106000" />
+      <workItem from="1772871613062" duration="106000" />
+      <workItem from="1772888980105" duration="5000" />
+      <workItem from="1772890968399" duration="5695000" />
+      <workItem from="1772901258700" duration="2070000" />
+      <workItem from="1772904908334" duration="737000" />
+      <workItem from="1772943417169" duration="511000" />
+      <workItem from="1772946979725" duration="6604000" />
+      <workItem from="1773033770348" duration="6164000" />
+      <workItem from="1773044234617" duration="1585000" />
+      <workItem from="1773051337154" duration="2699000" />
+      <workItem from="1773060976658" duration="2182000" />
+      <workItem from="1773064486017" duration="10328000" />
+      <workItem from="1773077814556" duration="1919000" />
+      <workItem from="1773109103757" duration="1442000" />
+      <workItem from="1773116413315" duration="2298000" />
+      <workItem from="1773128145839" duration="7000" />
+      <workItem from="1773131078367" duration="2946000" />
+      <workItem from="1773136372882" duration="538000" />
+      <workItem from="1773137416595" duration="240000" />
+      <workItem from="1773495033381" duration="272000" />
+      <workItem from="1773757066806" duration="3473000" />
+      <workItem from="1773808561613" duration="5518000" />
+      <workItem from="1773818694978" duration="206000" />
+      <workItem from="1773834821781" duration="998000" />
+      <workItem from="1773849927026" duration="109000" />
+      <workItem from="1773851584462" duration="861000" />
+      <workItem from="1774012114871" duration="4603000" />
+      <workItem from="1774185197701" duration="1258000" />
+      <workItem from="1774236886668" duration="6166000" />
+      <workItem from="1774248491557" duration="1312000" />
+      <workItem from="1774250285825" duration="1027000" />
+      <workItem from="1774251439538" duration="718000" />
+      <workItem from="1774269423974" duration="376000" />
+      <workItem from="1774269873879" duration="1214000" />
+      <workItem from="1774273058647" duration="2943000" />
+      <workItem from="1774276073879" duration="980000" />
+      <workItem from="1774345127993" duration="597000" />
+      <workItem from="1774358675213" duration="3535000" />
+      <workItem from="1774411985713" duration="779000" />
+      <workItem from="1774502710723" duration="24000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/example/demo/DemoApplication/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
